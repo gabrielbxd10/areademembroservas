@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Hierbas Sagradas · Área de Miembros</title>
+  <meta name="description" content="Área de miembros — Hierbas Sagradas. Tus ebooks, rituales y guías en un solo lugar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="leaf-bg" aria-hidden="true"></div>
+
+  <!-- ===== INICIO ===== -->
+  <main id="view-inicio" class="view is-active">
+    <header class="hero">
+      <div class="hero__mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="48" height="48">
+          <path d="M32 4c-9 10-18 16-18 30 0 10 8 18 18 22 10-4 18-12 18-22 0-14-9-20-18-30z" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M32 14v40M32 24c-6 0-10-3-12-7M32 24c6 0 10-3 12-7M32 36c-6 0-11-4-13-9M32 36c6 0 11-4 13-9M32 48c-5 0-9-3-11-7M32 48c5 0 9-3 11-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <p class="hero__eyebrow">Área de Miembros</p>
+      <h1 class="hero__title">Hierbas Sagradas</h1>
+      <p class="hero__subtitle">Tus ebooks, rituales y guías reunidos con cariño. Toca un material para abrirlo.</p>
+    </header>
+
+    <section class="featured" aria-label="Material destacado"></section>
+
+    <section class="content">
+      <h2 class="section-title"><span>Todo el contenido</span></h2>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <footer class="page-footer">
+      <span>Hecho con hierbas e intención 🌿</span>
+    </footer>
+  </main>
+
+  <!-- ===== MÁS CONTENIDOS ===== -->
+  <main id="view-bonus" class="view">
+    <div class="empty-state">
+      <div class="empty-state__icon" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="64" height="64">
+          <path d="M32 6C20 18 14 24 14 36c0 11 8 19 18 22 10-3 18-11 18-22 0-12-6-18-18-30z" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M32 16v36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h2>Más contenidos en camino</h2>
+      <p>Pronto se liberarán aquí materiales exclusivos. Vuelve pronto. ✨</p>
+    </div>
+  </main>
+
+  <!-- ===== HOLDERS FIJOS ===== -->
+  <nav class="tabbar" aria-label="Navegación principal">
+    <button class="tab is-active" data-view="inicio" type="button">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 10v9h14v-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Inicio</span>
+    </button>
+    <button class="tab" data-view="bonus" type="button">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 3l2.4 5 5.6.6-4.2 3.8 1.2 5.6L12 17.8 7 21l1.2-5.6L4 11.6l5.6-.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Más Contenidos</span>
+    </button>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>

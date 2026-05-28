@@ -1,0 +1,10 @@
+# OS / sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Pasta de PDFs locais (conteúdo agora vem do Google Drive)
+pdfs/
+
+# Config local do Claude Code
+.claude/settings.local.json
